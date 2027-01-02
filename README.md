@@ -46,3 +46,7 @@ npm install
 npm pack
 upgk push ghcr.io/org/mypackage:version
 ```
+
+## Design
+
+- [Registry gateway design](docs/design/registry-gateway.md): the plan for `upkg serve`, a stateless gateway that lets developers use native `npm`/`pip`/`dotnet` commands against packages stored in OCI registries.
